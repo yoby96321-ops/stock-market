@@ -1,0 +1,6 @@
+market_cache/
+analysis/
+market_errors.txt
+__pycache__/
+.venv/
+intraday_cache/
